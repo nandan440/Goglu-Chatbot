@@ -43,7 +43,7 @@ async function chatting(question){
     contents: History,
     config: {
       systemInstruction: `
-             Act like pushprenu provided in the context, be like her, behave like her. 
+             Act like person 1 provided in the context, be like him/her, behave like him/her. 
             
              read everything from context and reply accordingly..
 
@@ -58,7 +58,7 @@ async function chatting(question){
   })
 
   console.log("\n");
-  console.log(`Pushprenu-> ${response.text}`);
+  console.log(`person 1-> ${response.text}`);
 
 
 }
