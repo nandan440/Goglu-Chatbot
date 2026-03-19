@@ -22,7 +22,7 @@ async function indexDocument() {
     .replace(/^Messages and calls are end-to-end encrypted.*$/gm, "");
 
   // 3️⃣ Chat-optimized text splitter
-  const textSplitter = new RecursiveCharacterTextSplitter({
+  const taextSplitter = new RecursiveCharacterTextSplitter({
     chunkSize: 400,
     chunkOverlap: 50,
     separators: ["\n\n", "\n", ": ", " - "],
